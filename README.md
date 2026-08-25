@@ -1,3 +1,5 @@
+
+
 # Awesome Summer Schools & Programs for Brain-Computer Interfaces and Neurotechnology 
 
 Inspired by the amazing [awesome-mlss](https://github.com/sshkhr/awesome-mlss) repository, this is meant to be a 
@@ -72,7 +74,7 @@ you find!
   | [Neurotechnology Summer Course](https://cursosveranoucm.com/cursos/72307-2/)                                                                                                          | Madrid          | University of Madrid       | 10/07 - 12/07 | ???              | 200 Euro  | course in Spanish  |
   | [Neuromatch Academy - Computational Neuroscience](https://neuromatch.io/computational-neuroscience-course/)                                                                           | Online          | Neuromatch Academy         | 08/07 - 26/07 | 25/03            | varies    | multidisciplinary  |
   | [Hybrid Neural Interfaces Summer School](https://www.hybridneuro.feri.um.si/summerschools/HNI2024.html)                                                                               | Maribor         | University of Maribor      | 08/07 - 12/07 | ???              | FREE      | hdEMG              |
-  | [Introduction to Brain-Computer Interfaces](https://ep.jhu.edu/courses/585783-introduction-to-brain-computer-interfaces/)                                                             | Online          | John Hopkins University    | 28/05 - 22/08 | no deadline      | 5,270 USD | US candidates only |
+  | [Introduction to Brain-Computer Interfaces](https://ep.jhu.edu/courses/585783-introduction-to-brain-computer-interfaces/)                                                             | Online          | Johns Hopkins University    | 28/05 - 22/08 | no deadline      | 5,270 USD | US candidates only |
   | [BCI & Neurotechnology Spring School](https://www.gtec.at/spring-school-2024/)                                                                                                        | Vienna          | g.tech                     | 22/04 - 01/05 | ???              | ???       | hands-on           |
 
   </details>
